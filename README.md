@@ -1,2 +1,4 @@
-# daily-activity-11
-Daily GitHub activity number 11
+import datetime
+
+now = datetime.datetime.now()
+print("Current date and time:", now)
